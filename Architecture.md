@@ -5,6 +5,6 @@ MacDependency consists out of two separate projects
 
 # Used Libraries #
 MachO uses some libraries from [boost](http://www.boost.org), namely
-  * [filesystem](http://www.boost.org/doc/libs/1_40_0/libs/filesystem/index.html) for file handling
+  * [filesystem](http://www.boost.org/doc/libs/1_40_0/libs/filesystem/index.html) for file handling to also support wchar
   * [system](http://www.boost.org/doc/libs/1_40_0/libs/system/doc/index.html) as dependent library from filesystem
   * [process](http://www.highscore.de/boost/process/) (still in incubation) to start c++filt for demangling file names
